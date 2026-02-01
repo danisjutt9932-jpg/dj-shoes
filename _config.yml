@@ -1,0 +1,23 @@
+title: DJ Shoes
+description: Premium Footwear Lahore
+baseurl: ""
+url: "https://djshoes.netlify.app"
+whatsapp_number: "923001234567"
+store_location: "Liberty Market, Gulberg III, Lahore"
+currency: PKR
+
+collections:
+  products:
+    output: true
+    permalink: /product/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: products
+    values:
+      layout: product
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
